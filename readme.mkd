@@ -8,13 +8,13 @@ Wildsphere aligns with key SDGs including:
 
 ## SDG Goal Alignment
 
-## 4 Quality Education Interactive learning modules, quizzes, and species profiles
+### 4 Quality Education Interactive learning modules, quizzes, and species profiles
 
-## 13 Climate Action Data visualizations on migration, habitat loss, and population trends
+### 13 Climate Action Data visualizations on migration, habitat loss, and population trends
 
-## 15 Life on Land Species explorer, protected area maps, and conservation campaigns
+### 15 Life on Land Species explorer, protected area maps, and conservation campaigns
 
-## 17 Partnerships for the Goals Community forums, researcher collaboration, and open data sharing
+### 17 Partnerships for the Goals Community forums, researcher collaboration, and open data sharing
 
 Our mission is to:
 
