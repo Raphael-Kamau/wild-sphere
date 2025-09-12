@@ -1,3 +1,4 @@
+{/* CampaignWidget.tsx */}
 const CampaignsWidget = () => {
     return (
         <div>

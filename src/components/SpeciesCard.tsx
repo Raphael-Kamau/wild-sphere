@@ -1,3 +1,4 @@
+{/* SpeciesCard.tsx */}
 const Species = () => {
     return (
         <div>

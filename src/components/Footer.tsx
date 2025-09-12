@@ -1,3 +1,4 @@
+{/* Footer.tsx */}
 const Footer = () => {
     return (
         <div>
