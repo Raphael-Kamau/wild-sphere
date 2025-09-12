@@ -60,6 +60,8 @@ Wildsphere follows a modular, API-first architecture to support scalability and 
 ### UX & Design Principles
 
 - **Visual Identity**: Earthy tones, nature-inspired overlays, immersive storytelling
+- <img width="1317" height="654" alt="image" src="https://github.com/user-attachments/assets/52d789df-2d66-4960-90da-7972edbca9c0" />
+
 - **Accessibility**: Alt text, readable fonts, high contrast, keyboard navigation
 - **Storytelling**: Conservation heroes, success stories, community impact
 
