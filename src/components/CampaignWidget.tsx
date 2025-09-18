@@ -1,8 +1,10 @@
-{/* CampaignWidget.tsx */}
+{/* CampaignWidget.tsx */ }
+
 const CampaignsWidget = () => {
     return (
         <div>
             Campaign Widget
+            <hr />
         </div>
     );
 };

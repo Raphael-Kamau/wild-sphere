@@ -15,18 +15,16 @@ import Educate from './components/Educate';
 const App: React.FC = () => {
   return (
     <div>
-      <WildlifeNavbar />
-
-      <Routes>
-      <Route path="/" element={<HeroSection />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/species" element={<Species />} />
-      <Route path="/campaigns" element={<CampaignsWidget />} />
-      <Route path="/explore" element={<Explore />} />
-      <Route path="/dashboard" element={<Dashboard />} />
-      <Route path="/educate" element={<Educate />} />
-      <Route path="/footer" element={<Footer />} />
-    </Routes>
+      <WildlifeNavbar /> 
+      <div id='home'><HeroSection /></div>
+      <div id='about'><About /></div>         
+      <div id='explore'><Explore /></div>
+      <div id=''><Dashboard /></div>
+      <div id='campaign'><CampaignsWidget /></div>
+      <div id='species'><Species /></div>
+      <div id='educate'><Educate /></div>      
+      <Footer />
+      
     </div>    
   );
 };

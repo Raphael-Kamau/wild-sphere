@@ -3,6 +3,7 @@ const Species = () => {
     return (
         <div>
             Species Card
+            <hr />
         </div>
     );
 };

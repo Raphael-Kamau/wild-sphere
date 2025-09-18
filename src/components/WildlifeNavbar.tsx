@@ -24,9 +24,9 @@ const Navbar: React.FC = () => {
         </button>
         <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
           <ul className="navbar-nav">
-            <li className="nav-item"><Link className="nav-link text-light" to="/explore">Explore</Link></li>
-            <li className="nav-item"><Link className="nav-link text-light" to="/campaigns">Campaigns</Link></li>
-            <li className="nav-item"><Link className="nav-link text-light" to="/dashboard">Dashboard</Link></li>
+            <li className="nav-item"><Link className="nav-link text-light" to="#explore">Explore</Link></li>
+            <li className="nav-item"><Link className="nav-link text-light" to="#campaigns">Campaigns</Link></li>
+            <li className="nav-item"><Link className="nav-link text-light" to="#dashboard">Dashboard</Link></li>
           </ul>
         </div>
       </div>

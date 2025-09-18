@@ -3,6 +3,7 @@ const Dashboard = () => {
     <div>
       <h2>Dashboard</h2>
       <p>Track campaigns, species data, and user engagement.</p>
+      <hr />
     </div>
   );
 };
